@@ -1,0 +1,5 @@
+Git quick start
+
+git status to check status
+git add to stage selected changes
+git commit to commit records staged changes
